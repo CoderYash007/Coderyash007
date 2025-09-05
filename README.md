@@ -18,13 +18,13 @@
  </div>
  
 <div align="center"> 
-  <a href="mailto:rahuljagtap326@gmail.com">
+  <a href="mailto:Shevkaryash@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
-  <a href="https://www.linkedin.com/in/rahul-jagtap-a609111ba/" target="_blank">
+  <a href="https://www.linkedin.com/in/rahul-jagtap-a609/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
   </a>
-  <a href="https://github.com/rahul8020" target="_blank">
+  <a href="https://github.com/CoderYash007" target="_blank">
      <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
   </a>
 </div>
